@@ -13,6 +13,6 @@ public class FirstTest extends BaseTest { //extends BaseTest, means we can use h
 		if (page.isVisible("button:has-text('Accept all')")) {
 			page.click("button:has-text('Accept all')");
 		}
-		System.out.println("The Page title is : " + page.title());
+		System.out.println("The Page Title is : " + page.title());
 	}
 }
